@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany osobních údajů – Já vím!</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 18px 48px; line-height: 1.55; color: #1d2433; }
+h1 { font-size: 1.55rem; } h3 { font-size: 1.1rem; margin-top: 1.6em; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; } th, td { border: 1px solid #d5d9e3; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f3f5fa; } .box { background: #f3f5fa; border-radius: 12px; padding: 4px 18px; }
+</style></head><body>
+<h1>Zásady ochrany osobních údajů – Já vím!</h1>
+<p>Platné od [datum spuštění bety].</p>
+<h3>1. Kdo údaje zpracovává</h3>
+<p>Správcem je Tomáš Knutelský, České Budějovice, e-mail javim.podpora@outlook.cz; po založení živnosti doplníme IČO. Pověřence pro ochranu osobních údajů nemáme, zákon nám ho neukládá – s čímkoli se obracejte na uvedený e-mail.</p>
+<h3>2. Jaké údaje a proč</h3>
+<table>
+<thead>
+<tr>
+<th>Kdo</th>
+<th>Údaje</th>
+<th>Proč</th>
+<th>Právní základ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rodič</td>
+<td>e-mail a přihlášení, nastavení</td>
+<td>účet rodiče, správa dětí</td>
+<td>plnění smlouvy (čl. 6 odst. 1 písm. b GDPR)</td>
+</tr>
+<tr>
+<td>Rodič</td>
+<td>udělené souhlasy (druh, verze, čas)</td>
+<td>doložení souhlasu</td>
+<td>právní povinnost (písm. c)</td>
+</tr>
+<tr>
+<td>Rodič</td>
+<td>odpověď na otázku o ceně v betě</td>
+<td>vyhodnocení bety</td>
+<td>souhlas (písm. a) – dobrovolné</td>
+</tr>
+<tr>
+<td>Dítě</td>
+<td>přezdívka (ne celé jméno), ročník, pseudonymní identifikátor mobilu, zadání, odpovědi, výsledky, čas řešení, přehled pokroku</td>
+<td>procvičování, oprava, přehled pro rodiče</td>
+<td>souhlas zákonného zástupce (písm. a, čl. 8 GDPR)</td>
+</tr>
+<tr>
+<td>Dítě</td>
+<td>fotky zadání nebo řešení, text vlastního zadání</td>
+<td>přečtení a oprava pomocí AI</td>
+<td>samostatný souhlas zákonného zástupce (písm. a)</td>
+</tr>
+<tr>
+<td>Dítě i rodič</td>
+<td>hlášení problému (vybrané úlohy, krátká poznámka)</td>
+<td>oprava chyb aplikace a AI, nevhodný obsah</td>
+<td>oprávněný zájem (písm. f)</td>
+</tr>
+<tr>
+<td>Technické</td>
+<td>počty použití AI, IP adresa a záznamy serveru</td>
+<td>pojistka proti zneužití, bezpečnost</td>
+<td>oprávněný zájem (písm. f)</td>
+</tr>
+</tbody>
+</table>
+<p>Přezdívka a identifikátor mohou být osobní údaj, proto s nimi zacházíme stejně opatrně. Poskytnutí údajů pro AI a odpověď o ceně jsou dobrovolné – bez nich jde běžné procvičování dál. Nesbíráme polohu, kontakty, reklamní identifikátor ani údaje o zdraví. V aplikaci nejsou reklamy ani sledovací nástroje třetích stran a údaje neprodáváme.</p>
+<h3>3. Děti a souhlas rodiče</h3>
+<p>Aplikace je pro děti ze ZŠ. Pokud zpracování stojí na souhlasu, dítě ho v Česku může samo udělit od 15 let; u mladších dětí ho uděluje osoba s rodičovskou odpovědností. Funkce AI (fotky, vlastní zadání) vyžadují zapojení rodiče vždy, bez ohledu na ročník. Souhlas jde kdykoli odvolat v aplikaci (Rodič → Nastavení); odvolání nemění zákonnost toho, co proběhlo předtím.</p>
+<h3>4. Umělá inteligence</h3>
+<p>Fotky a vlastní zadání posíláme k přečtení a opravě službě Claude (Anthropic, komerční API). V aplikaci je vždy vidět, že opravuje AI. AI se může splést – výsledky slouží jen k domácímu procvičování, ne ke školnímu hodnocení. Body a čísla přepočítává náš program a u každého výsledku jde nahlásit problém. Fotky neukládáme do databáze aplikace. Anthropic vstupy a výstupy standardně maže do 30 dnů; déle je drží jen při porušení jeho pravidel nebo kvůli zákonu. Data z API nepoužívá k trénování modelů.</p>
+<h3>5. Komu údaje předáváme (zpracovatelé)</h3>
+<table>
+<thead>
+<tr>
+<th>Příjemce</th>
+<th>K čemu</th>
+<th>Kde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase Inc.</td>
+<td>databáze, přihlášení, serverové funkce</td>
+<td>databáze v regionu Central EU (Frankfurt); podpůrné služby mohou běžet mimo EU podle smlouvy o zpracování</td>
+</tr>
+<tr>
+<td>Anthropic PBC</td>
+<td>čtení fotek a oprava pomocí AI (jen se souhlasem)</td>
+<td>USA – předání na základě standardních smluvních doložek EU, které jsou součástí smlouvy o zpracování (DPA) Anthropic</td>
+</tr>
+<tr>
+<td>Google (Google Play)</td>
+<td>distribuce aplikace, seznam testerů v betě</td>
+<td>vlastní zpracování podle zásad Google</td>
+</tr>
+</tbody>
+</table>
+<p>Kopii záruk pro předání do USA vám na požádání pošleme. Údaje nikomu dalšímu nepředáváme, ledaže to vyžaduje zákon.</p>
+<h3>6. Jak dlouho údaje uchováváme</h3>
+<ul>
+<li>Fotky: v aplikaci se neukládají; u Anthropic nejdéle 30 dnů (viz bod 4).</li>
+<li>Účet, děti, cvičení a výsledky: dokud účet nesmažete; po smazání do 30 dnů.</li>
+<li>Hlášení problémů: nejdéle 180 dní.</li>
+<li>Evidence souhlasů: po dobu účtu a 3 roky po jeho zrušení kvůli doložení.</li>
+<li>Odpověď o ceně: do konce vyhodnocení bety.</li>
+<li>Záznamy serveru: nejdéle 7 dní.</li>
+<li>E-maily z dotazníku pro betu: do spuštění aplikace, nebo dřív na požádání.</li>
+</ul>
+<h3>7. Vaše práva a smazání účtu</h3>
+<p>Máte právo na přístup, opravu, výmaz, omezení zpracování, přenositelnost a na námitku proti zpracování z oprávněného zájmu; souhlas můžete kdykoli odvolat. Odpovíme bez zbytečného odkladu, nejpozději do jednoho měsíce (v odůvodněných případech lze lhůtu podle GDPR prodloužit). Smazat účet a s ním údaje dětí můžete v aplikaci nebo přes stránku <a href="smazani-uctu.html">stránku Smazání účtu</a>; po ověření, že jde o váš účet, vše smažeme. Stížnost můžete podat u Úřadu pro ochranu osobních údajů (Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz).</p>
+<h3>8. Zabezpečení</h3>
+<p>Přenos je šifrovaný, přístup k údajům hlídá databáze podle oprávnění (rodič vidí jen své děti, mobil dítěte jen své úlohy). Klíče k AI jsou jen na serveru, nikdy v aplikaci.</p>
+<h3>9. Změny</h3>
+<p>O podstatných změnách dáme vědět v aplikaci. Pokud změna vyžaduje nový souhlas, vyžádáme si ho předem. Aktuální verze je vždy na této stránce.</p><h2>Krátce pro děti</h2><div class="box"><p><em>Jak chráníme tvoje údaje:</em> Pamatujeme si tvoje cvičení a výsledky, abychom ti mohli pomáhat s učením. Tvoje celé jméno nepotřebujeme. Když fotíš úkol, pomáhá nám umělá inteligence – a ta se někdy splete. Na fotky ani do poznámek nepiš své jméno, adresu ani jiné osobní věci. Když něco nesedí, nahlas to nebo zavolej rodiče.</p></div>
+</body></html>
